@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polityka prywatności – Plan zajęć (aplikacja nieoficjalna)</title>
+  <style>
+    :root { color-scheme: light dark; --text:#17191C; --muted:#5B6270; --bg:#FFFFFF; --card:#F4F5F7; --accent:#2B4C9B; --border:#E3E5E8; }
+    @media (prefers-color-scheme: dark) { :root { --text:#ECEEF1; --muted:#9AA1AD; --bg:#0F1115; --card:#1A1D23; --accent:#7F9CF5; --border:#2A2E36; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 8px; }
+    h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+    p, li { margin: 8px 0; }
+    ul { padding-left: 1.3em; }
+    .meta { color: var(--muted); margin-bottom: 24px; }
+    .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; }
+    a { color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .95rem; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    footer { margin-top: 48px; color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Polityka prywatności aplikacji „Plan zajęć”</h1>
+  <p class="meta">Obowiązuje od 7 grudnia 2026 r.</p>
+
+  <div class="box">
+    <p><strong>W skrócie:</strong> aplikacja pokazuje Twój plan zajęć z USOS Politechniki Śląskiej.
+    Hasła nie widzimy (logujesz się na stronie uczelni). Dane są przechowywane tylko na Twoim telefonie.
+    Nie ma reklam, analityki ani śledzenia. Zapytania do USOS przechodzą przez serwer pośredniczący,
+    który niczego nie zapisuje.</p>
+  </div>
+
+  <p>„Plan zajęć” to <strong>aplikacja nieoficjalna</strong>, niezwiązana z Politechniką Śląską ani z twórcami
+  systemu USOS. Niniejsza polityka spełnia obowiązek informacyjny z art. 13 i 14 Rozporządzenia Parlamentu
+  Europejskiego i Rady (UE) 2016/679 (RODO).</p>
+
+  <h2>1. Administrator danych</h2>
+  <p>Administratorem danych osobowych przetwarzanych w związku z działaniem aplikacji jest
+  <strong>Jakub Muszioł</strong>, twórca aplikacji.<br>
+  Kontakt we wszystkich sprawach dotyczących danych: <a href="mailto:muszioljakub@outlook.com">muszioljakub@outlook.com</a>.</p>
+
+  <h2>2. Skąd pochodzą dane</h2>
+  <p>Dane pobierane są z <strong>USOS API Politechniki Śląskiej</strong> (usosapi.polsl.pl) dopiero wtedy,
+  gdy zalogujesz się na stronie uczelni i zatwierdzisz dostęp aplikacji. Na ekranie zgody USOS widzisz,
+  o jakie uprawnienia prosi aplikacja. Aplikacja prosi wyłącznie o:</p>
+  <ul>
+    <li><strong>studies</strong> – dostęp do planu zajęć,</li>
+    <li><strong>offline_access</strong> – aby nie trzeba było logować się ponownie co dwie godziny.</li>
+  </ul>
+  <p>Aplikacja <strong>nie ma dostępu</strong> do Twojego hasła, ocen, adresu e-mail, numeru telefonu,
+  numeru PESEL, płatności ani zdjęcia.</p>
+
+  <h2>3. Jakie dane, w jakim celu i na jakiej podstawie</h2>
+  <table>
+    <tr><th>Dane</th><th>Cel</th><th>Podstawa prawna</th></tr>
+    <tr>
+      <td>Twoje imię, nazwisko i identyfikator użytkownika USOS</td>
+      <td>Powitanie w aplikacji, powiązanie danych z kontem</td>
+      <td>art. 6 ust. 1 lit. b RODO – świadczenie usługi, z której korzystasz</td>
+    </tr>
+    <tr>
+      <td>Plan zajęć: przedmioty, rodzaj zajęć, godziny, budynki, sale, numery grup</td>
+      <td>Wyświetlanie planu, widżet na ekranie głównym, przypomnienia</td>
+      <td>art. 6 ust. 1 lit. b RODO</td>
+    </tr>
+    <tr>
+      <td>Tytuły, imiona i nazwiska prowadzących zajęcia</td>
+      <td>Pokazanie, kto prowadzi zajęcia</td>
+      <td>art. 6 ust. 1 lit. f RODO – prawnie uzasadniony interes: umożliwienie studentom identyfikacji prowadzących (dane te są udostępniane studentom w USOS)</td>
+    </tr>
+    <tr>
+      <td>Tokeny dostępu OAuth wydane przez USOS</td>
+      <td>Pobieranie aktualnego planu bez podawania hasła</td>
+      <td>art. 6 ust. 1 lit. b RODO</td>
+    </tr>
+    <tr>
+      <td>Ustawienia: motyw, czas przypomnień</td>
+      <td>Zapamiętanie Twoich preferencji</td>
+      <td>art. 6 ust. 1 lit. b RODO</td>
+    </tr>
+  </table>
+  <p>Aplikacja nie zbiera danych analitycznych, nie wyświetla reklam, nie śledzi lokalizacji i nie stosuje
+  profilowania ani zautomatyzowanego podejmowania decyzji.</p>
+
+  <h2>4. Gdzie dane są przechowywane</h2>
+  <ul>
+    <li><strong>Tylko na Twoim urządzeniu.</strong> Tokeny dostępu są zapisane w bezpiecznym magazynie systemu
+      (Keychain na iOS, Keystore na Androidzie). Plan, nazwiska prowadzących i ustawienia – w pamięci aplikacji.</li>
+    <li><strong>Widżet</strong> otrzymuje plan na najbliższe dni; dane te są zapisane lokalnie, w pamięci
+      współdzielonej aplikacji i widżetu na tym samym urządzeniu.</li>
+    <li><strong>Przypomnienia</strong> są planowane lokalnie przez system telefonu, bez serwera powiadomień push.</li>
+    <li>Administrator <strong>nie prowadzi żadnej bazy danych</strong> i nie ma wglądu w Twój plan.</li>
+  </ul>
+
+  <h2>5. Serwer pośredniczący i odbiorcy danych</h2>
+  <p>Aby klucz aplikacji do USOS API nie był zapisany w samej aplikacji, zapytania do USOS przechodzą przez
+  serwer pośredniczący działający w usłudze <strong>Cloudflare Workers</strong> (Cloudflare, Inc.).
+  Serwer dodaje do zapytania podpis aplikacji i przekazuje je do USOS API Politechniki Śląskiej, a odpowiedź
+  odsyła do telefonu. Serwer <strong>nie zapisuje</strong> treści zapytań ani odpowiedzi; dane przechodzą
+  przez niego tylko na czas obsługi zapytania. Cloudflare jako dostawca infrastruktury przetwarza techniczne
+  dane połączenia (np. adres IP) w zakresie niezbędnym do działania i bezpieczeństwa usługi – na zasadach
+  opisanych w <a href="https://www.cloudflare.com/privacypolicy/">polityce prywatności Cloudflare</a>.
+  Cloudflare może przetwarzać dane poza Europejskim Obszarem Gospodarczym; w takim przypadku stosuje
+  mechanizmy przewidziane w RODO (m.in. standardowe klauzule umowne).</p>
+  <p>Odbiorcami danych są więc wyłącznie:</p>
+  <ul>
+    <li>Politechnika Śląska – jako dostawca USOS API (to od niej pochodzą dane),</li>
+    <li>Cloudflare, Inc. – jako dostawca infrastruktury serwera pośredniczącego.</li>
+  </ul>
+  <p>Dane nie są sprzedawane ani przekazywane innym podmiotom.</p>
+
+  <h2>6. Jak długo przechowujemy dane</h2>
+  <p>Dane pozostają na urządzeniu do chwili <strong>wylogowania</strong> się w aplikacji (Ustawienia → Wyloguj)
+  lub jej <strong>odinstalowania</strong>. Wylogowanie usuwa tokeny, plan i nazwiska prowadzących oraz
+  zaplanowane przypomnienia; zachowane zostają jedynie ustawienia motywu i przypomnień.
+  Serwer pośredniczący nie przechowuje danych.</p>
+
+  <h2>7. Twoje prawa</h2>
+  <p>Masz prawo do: dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania,
+  przenoszenia danych oraz wniesienia sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie.
+  W praktyce:</p>
+  <ul>
+    <li>wszystkie dane widzisz w aplikacji; usuniesz je, wylogowując się lub odinstalowując aplikację,</li>
+    <li>dostęp aplikacji do konta cofniesz w panelu <strong>USOSapps</strong> Politechniki Śląskiej – tokeny przestaną działać,</li>
+    <li>błędy w samych danych (np. w planie) poprawia uczelnia w systemie USOS,</li>
+    <li>w każdej sprawie możesz napisać na <a href="mailto:muszioljakub@outlook.com">muszioljakub@outlook.com</a>.</li>
+  </ul>
+  <p>Przysługuje Ci także prawo wniesienia skargi do organu nadzorczego – <strong>Prezesa Urzędu Ochrony
+  Danych Osobowych</strong> (ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+
+  <h2>8. Dobrowolność</h2>
+  <p>Korzystanie z aplikacji jest dobrowolne. Bez zalogowania możesz obejrzeć przykładowy plan (tryb demo),
+  który nie wymaga żadnych danych.</p>
+
+  <h2>9. Uprawnienia aplikacji na telefonie</h2>
+  <ul>
+    <li><strong>Internet</strong> – pobieranie planu.</li>
+    <li><strong>Powiadomienia</strong> – tylko jeśli sam włączysz przypomnienia w ustawieniach.</li>
+  </ul>
+
+  <h2>10. Zmiany polityki</h2>
+  <p>O istotnych zmianach poinformujemy na tej stronie, aktualizując datę obowiązywania. Poprzednie wersje
+  są dostępne w historii repozytorium tej strony.</p>
+
+  <footer>
+    „Plan zajęć” – aplikacja nieoficjalna, niezwiązana z Politechniką Śląską ani z twórcami systemu USOS.
+  </footer>
+</main>
+</body>
+</html>
